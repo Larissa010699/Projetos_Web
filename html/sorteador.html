@@ -4,15 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sorteador</title>
-    <script src="../js/script_sorteador.js"></script>
+    <script src="../js/script_sorteador.js" defer></script>
+    <link rel="stylesheet" href="../css/estilo_sorteador.css">
 </head>
 <body>
     <h1>Sorteador</h1>
     <form>
         Número inicial: <input type="text" id="num_inicial"><br><br>
         Número final: <input type="text" id="num_final"><br><br>
-        <button id="sorteador">Sortear </button>
+        <input type="submit" value="Sorteador" onclick="sorteador()">
     </form>
+    <br><br>
+    <h2 id="sorteado"></h2>
 
 </body>
 </html>
