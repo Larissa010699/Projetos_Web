@@ -1,0 +1,263 @@
+/* ===== CONFIGURAÇÃO GERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #ff00cc,
+        #7928ca,
+        #00c9ff,
+        #00e676
+    );
+
+    background-size: 300% 300%;
+    animation: fundoAnimado 8s ease infinite;
+}
+
+/* ===== ANIMAÇÃO DO FUNDO ===== */
+@keyframes fundoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== CONTAINER PRINCIPAL ===== */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 30px;
+    border-radius: 30px;
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    border: 5px solid #ffe600;
+
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    color: #ff00a8;
+    font-size: 30px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 0 #ffe600;
+}
+
+h2 {
+    color: #7928ca;
+    margin: 20px 0;
+    font-size: 25px;
+}
+
+h3 {
+    color: #ff5722;
+    margin: 22px 0 12px;
+    font-size: 19px;
+}
+
+/* ===== PARÁGRAFOS ===== */
+p {
+    color: #444;
+    font-size: 16px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f5edff;
+    border-radius: 20px;
+}
+
+/* ===== SELECT ===== */
+select {
+    width: 100%;
+    padding: 14px;
+    border: 3px solid #a855f7;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #7928ca;
+    background: #fff;
+    cursor: pointer;
+    outline: none;
+    margin: 12px 0 18px;
+}
+
+/* ===== INPUT ===== */
+input {
+    width: 100%;
+    padding: 15px;
+    border: 3px solid #00c9ff;
+    border-radius: 15px;
+    font-size: 17px;
+    text-align: center;
+    outline: none;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+
+input:focus,
+select:focus {
+    border-color: #ff00a8;
+    box-shadow: 0 0 12px #ff80d5;
+}
+
+/* ===== BOTÕES ===== */
+button {
+    background: linear-gradient(135deg, #ff00a8, #7928ca);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 7px 3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 0 #4b1680;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.04);
+    background: linear-gradient(135deg, #ff5722, #ff00a8);
+    box-shadow: 0 8px 0 #b52b75;
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #4b1680;
+}
+
+/* ===== BOTÃO PLAY ===== */
+#inicio button {
+    background: linear-gradient(135deg, #00e676, #00bcd4);
+    color: #fff;
+    width: 100%;
+    font-size: 20px;
+    padding: 16px;
+    box-shadow: 0 5px 0 #008c75;
+}
+
+/* ===== INFORMAÇÕES DO JOGO ===== */
+.informacoes {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.informacoes p {
+    background: #ffe600;
+    color: #5b2c00;
+    padding: 13px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 120px;
+    box-shadow: 0 4px 8px #00000020;
+}
+
+/* ===== MENSAGEM ===== */
+#mensagem {
+    background: #e0f7ff;
+    color: #0066cc;
+    border: 2px dashed #00bcd4;
+    border-radius: 15px;
+    padding: 16px;
+    font-size: 17px;
+    margin: 20px 0;
+    animation: pulsar 2s infinite;
+}
+
+@keyframes pulsar {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+}
+
+/* ===== ENTRADA DO PALPITE ===== */
+.entrada {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* ===== RESULTADO DAS AJUDAS ===== */
+#resultado {
+    background: #fff3cd;
+    color: #d35400;
+    border: 2px dashed #ff9800;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 20px 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#resultado h2 {
+    color: #00b85a;
+}
+
+/* ===== BOTÃO REINICIAR ===== */
+#btnReiniciar {
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    width: 100%;
+    margin-top: 20px;
+    box-shadow: 0 5px 0 #b33b00;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 100%;
+        margin: 7px 0;
+    }
+
+    .informacoes {
+        flex-direction: column;
+    }
+}
