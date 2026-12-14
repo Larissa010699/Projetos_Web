@@ -1,0 +1,466 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --roxo: #7B2FF7;
+    --rosa: #FF3CAC;
+    --azul: #2B86C5;
+    --verde: #00C896;
+    --amarelo: #FFD93D;
+    --fundo: #F5F0FF;
+    --texto: #30234D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 40px 15px;
+    color: var(--texto);
+
+    background:
+        radial-gradient(circle at 10% 20%, #ffc6e8 0%, transparent 30%),
+        radial-gradient(circle at 90% 80%, #b9e9ff 0%, transparent 30%),
+        linear-gradient(135deg, #f7eaff, #e8f5ff, #fff0f5);
+}
+
+/* ==============================
+   CONTAINER PRINCIPAL
+============================== */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background: rgba(255,255,255,0.92);
+    border-radius: 28px;
+
+    box-shadow:
+        0 20px 60px rgba(123,47,247,0.15),
+        0 5px 15px rgba(255,60,172,0.08);
+
+    border: 2px solid white;
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   CABEÇALHO
+============================== */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+
+    background: linear-gradient(
+        90deg,
+        #7B2FF7,
+        #FF3CAC,
+        #2B86C5
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    margin-bottom: 10px;
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+header p {
+    color: #887B9E;
+    font-size: 14px;
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* ==============================
+   FORMULÁRIO
+============================== */
+
+.formulario form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.formulario input {
+    flex: 1;
+    padding: 17px 20px;
+
+    border: 2px solid #E5D8FF;
+    border-radius: 15px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    background: #FAF8FF;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.formulario input:focus {
+    border-color: var(--roxo);
+    background: white;
+
+    box-shadow: 0 0 0 5px rgba(123,47,247,0.12);
+
+    transform: scale(1.01);
+}
+
+.formulario button {
+    padding: 15px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #7B2FF7,
+        #FF3CAC
+    );
+
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    border: none;
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    box-shadow: 0 7px 18px rgba(255,60,172,0.3);
+
+    transition: all 0.3s ease;
+}
+
+.formulario button:hover {
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow: 0 12px 25px rgba(123,47,247,0.3);
+}
+
+.formulario button:active {
+    transform: scale(0.96);
+}
+
+/* ==============================
+   CARDS DOS CONTADORES
+============================== */
+
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.contador {
+    padding: 23px 12px;
+    text-align: center;
+
+    border-radius: 20px;
+    color: white;
+
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.contador:nth-child(1) {
+    background: linear-gradient(135deg, #7B2FF7, #A66CFF);
+    box-shadow: 0 8px 20px #7b2ff744;
+}
+
+.contador:nth-child(2) {
+    background: linear-gradient(135deg, #FF8A00, #FFD93D);
+    box-shadow: 0 8px 20px #ffb52b44;
+}
+
+.contador:nth-child(3) {
+    background: linear-gradient(135deg, #00B894, #00E6A5);
+    box-shadow: 0 8px 20px #00c89644;
+}
+
+.contador:hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+
+.contador span {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.contador strong {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+/* ==============================
+   TÍTULO DAS LISTAS
+============================== */
+
+.listas h2 {
+    font-size: 23px;
+    color: var(--roxo);
+    margin-bottom: 22px;
+}
+
+.listas h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 5px;
+    margin-top: 7px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        var(--rosa),
+        var(--roxo)
+    );
+}
+
+/* ==============================
+   CATEGORIAS
+============================== */
+
+.categoria {
+    margin-bottom: 22px;
+    padding: 22px;
+
+    border-radius: 20px;
+    background: white;
+
+    border: 2px solid #F0E7FF;
+
+    box-shadow: 0 5px 18px rgba(70,30,130,0.06);
+
+    animation: entrar 0.4s ease;
+    transition: 0.3s;
+}
+
+@keyframes entrar {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.categoria:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(123,47,247,0.12);
+}
+
+/* Cores diferentes por categoria */
+
+.categoria:nth-child(4n+1) {
+    border-left: 7px solid #7B2FF7;
+}
+
+.categoria:nth-child(4n+2) {
+    border-left: 7px solid #FF3CAC;
+}
+
+.categoria:nth-child(4n+3) {
+    border-left: 7px solid #00C896;
+}
+
+.categoria:nth-child(4n+4) {
+    border-left: 7px solid #FFB800;
+}
+
+.categoria h3 {
+    font-size: 17px;
+    color: var(--roxo);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.categoria ol {
+    padding-left: 25px;
+}
+
+.categoria li {
+    padding: 12px 5px;
+    border-bottom: 1px solid #F1ECF8;
+}
+
+.item-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.item-nome {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   CHECKBOX
+============================== */
+
+.item-conteudo input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #00C896;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.item-conteudo input[type="checkbox"]:hover {
+    transform: scale(1.2);
+}
+
+.comprado .item-nome {
+    text-decoration: line-through;
+    color: #B6AFC3;
+    opacity: 0.7;
+}
+
+/* ==============================
+   BOTÃO EXCLUIR
+============================== */
+
+.btn-excluir {
+    padding: 8px 13px;
+
+    background: linear-gradient(
+        135deg,
+        #FF416C,
+        #FF4B2B
+    );
+
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-excluir:hover {
+    transform: scale(1.08) rotate(-2deg);
+    box-shadow: 0 5px 12px #ff416c55;
+}
+
+/* ==============================
+   LISTA VAZIA
+============================== */
+
+.vazio {
+    text-align: center;
+    padding: 35px 15px;
+
+    color: #A69AB9;
+    background: #FAF7FF;
+
+    border: 2px dashed #D9C7FF;
+    border-radius: 18px;
+
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 22px 16px;
+        border-radius: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .formulario form {
+        flex-direction: column;
+    }
+
+    .formulario button {
+        padding: 15px;
+    }
+
+    .resumo {
+        gap: 8px;
+    }
+
+    .contador {
+        padding: 16px 5px;
+        border-radius: 14px;
+    }
+
+    .contador span {
+        font-size: 11px;
+    }
+
+    .contador strong {
+        font-size: 25px;
+    }
+
+    .categoria {
+        padding: 16px;
+    }
+}
+
+/* Acessibilidade: respeita preferência por menos animações */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

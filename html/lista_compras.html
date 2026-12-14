@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras Inteligente</title>
+    <link rel="stylesheet" href="../css/estilo_lista.css">
+    <script src="../js/script_lista.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🛒 Minha Lista de Compras</h1>
+            <p>Organize suas compras automaticamente por categoria.</p>
+        </header>
+
+        <section class="formulario">
+            <form id="formCompra">
+                <input
+                    type="text"
+                    id="itemInput"
+                    placeholder="Digite um produto..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">Adicionar item</button>
+            </form>
+        </section>
+
+        <section class="resumo">
+            <div class="contador">
+                <span>Total de itens</span>
+                <strong id="totalItens">0</strong>
+            </div>
+
+            <div class="contador">
+                <span>Pendentes</span>
+                <strong id="pendentes">0</strong>
+            </div>
+
+            <div class="contador">
+                <span>Comprados</span>
+                <strong id="comprados">0</strong>
+            </div>
+        </section>
+
+        <section class="listas">
+            <h2>Minhas listas</h2>
+            <div id="listasCategorias">
+                <p class="vazio">
+                    Nenhum item adicionado ainda.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    
+</body>
+</html>
